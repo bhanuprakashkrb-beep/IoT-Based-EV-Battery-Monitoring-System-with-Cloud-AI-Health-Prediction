@@ -83,7 +83,8 @@ Authors:
     Mrs. Amrutavarshini S. Hadimani
 
 Affiliation: Department of Electronics and Communication Engineering, Kalpataru Institute of Technology, Tiptur, Karnataka, India.
-
+    IJSREM-Research-Paper.pdf
+    
 **Important Research Note**
 
 The implemented prototype calculates battery percentage, health-related indicators, remaining-life indication, and nominal range using programmed firmware logic.
