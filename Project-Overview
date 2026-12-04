@@ -16,4 +16,4 @@ Scope and limitations
 
 Battery percentage, health-related indicators, remaining-life indication, and nominal range are calculated using programmed firmware logic. The paper proposes a cloud machine-learning framework for future battery-health analysis; a trained and experimentally validated AI model is not claimed as part of the current prototype.
 
-See the published paper in  for the full methodology, architecture, and evaluation.
+See the published paper in IJSREM-Research-Paper.pdf for the full methodology, architecture, and evaluation.
