@@ -57,8 +57,10 @@ The system follows this process:
 **Project Images**
 1. System Block Diagram
    <img width="676" height="748" alt="Block Diagram" src="https://github.com/user-attachments/assets/61a38962-8055-442e-a1a7-06cfd300e4a4" />
+   
 2. EV Battery Hardware Implementation
    <img width="1426" height="1103" alt="fig2_hardware_implementation png" src="https://github.com/user-attachments/assets/29988457-d408-42b2-afcb-ecccab58426b" />
+   
 3. Web Dashboard
    <img width="1878" height="916" alt="dashboard png" src="https://github.com/user-attachments/assets/422073c6-6646-40e4-88af-4b1c2987663d" />
 
